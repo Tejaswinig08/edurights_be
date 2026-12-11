@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real DB URIs, JWT secrets, SMTP, or API keys)
+.env
+.env.*
+!.env.example
+
+# Private keys & certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+certs/
+secrets/
+
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.bak
+*.pid
+~$*
+
+# Coverage & build artifacts
+coverage/
+.nyc_output/
+dist/
+
+# Local database dumps & student data exports
+dump/
+backups/
+exports/
+*.bson
+*.archive
+*.dump
+*.sql
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+
+# Local ad-hoc dev/admin scripts (contain sample credentials or target live MONGO_URI)
+seed-admin.js
+make-admin.js
+check-progress.js
+list-users.js
+test-e2e.js
+test-p2-p3.js
+test-p4.js
+test-security.js
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
